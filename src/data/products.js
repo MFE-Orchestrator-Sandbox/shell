@@ -1,0 +1,78 @@
+// Catalogo della home. La forma degli articoli è quella che il remote "checkout"
+// si aspetta nel prop `items` (id, name, variant, price, emoji, qty).
+export const PRODUCTS = [
+	{
+		id: "sku-anodized-lamp",
+		name: "Lampada Anodized",
+		variant: "Alluminio / Warm 2700K",
+		price: 149,
+		emoji: "🛋️",
+		category: "Illuminazione",
+		blurb: "Corpo in alluminio anodizzato, dimmer a sfioramento.",
+	},
+	{
+		id: "sku-linen-throw",
+		name: "Plaid in lino lavato",
+		variant: "Sabbia / 130x180",
+		price: 89,
+		emoji: "🧺",
+		category: "Tessili",
+		blurb: "Lino europeo lavato in capo, bordo rifinito a mano.",
+	},
+	{
+		id: "sku-ceramic-mug",
+		name: "Tazza in gres",
+		variant: "Verde salvia / 350ml",
+		price: 24,
+		emoji: "☕",
+		category: "Cucina",
+		blurb: "Gres smaltato, adatta a lavastoviglie e microonde.",
+	},
+	{
+		id: "sku-oak-tray",
+		name: "Vassoio in rovere",
+		variant: "Rovere oliato / 45cm",
+		price: 62,
+		emoji: "🪵",
+		category: "Cucina",
+		blurb: "Massello oliato, maniglie fresate nel pieno.",
+	},
+	{
+		id: "sku-cotton-apron",
+		name: "Grembiule in cotone",
+		variant: "Antracite / taglia unica",
+		price: 39,
+		emoji: "🧵",
+		category: "Cucina",
+		blurb: "Canvas 320g, tracolla regolabile in cuoio.",
+	},
+	{
+		id: "sku-glass-carafe",
+		name: "Caraffa in vetro",
+		variant: "Borosilicato / 1L",
+		price: 34,
+		emoji: "🫗",
+		category: "Tavola",
+		blurb: "Vetro soffiato a bocca, resistente agli sbalzi termici.",
+	},
+	{
+		id: "sku-wool-cushion",
+		name: "Cuscino in lana",
+		variant: "Ruggine / 50x50",
+		price: 55,
+		emoji: "🛏️",
+		category: "Tessili",
+		blurb: "Lana vergine, imbottitura in piuma rimovibile.",
+	},
+	{
+		id: "sku-brass-clock",
+		name: "Orologio da tavolo",
+		variant: "Ottone spazzolato",
+		price: 118,
+		emoji: "🕰️",
+		category: "Complementi",
+		blurb: "Movimento silenzioso, quadrante in ottone spazzolato.",
+	},
+]
+
+export const CATEGORIES = ["Tutti", ...new Set(PRODUCTS.map((p) => p.category))]
